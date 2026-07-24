@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casaevo - Muebles de importación</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome (iconos) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="home.css" />
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <header class="navbar">
+    <div class="container nav-container">
+<img class="logo" src="assets/LOGO CASAEVO.png" alt="Logo Casaevo" class="logo" />
+      <nav class="nav-links" id="navLinks">
+        <a href="#bancos">Bancos</a>
+        <a href="#sillones">Sillones</a>
+        <a href="#comedores">Comedores</a>
+        <a href="#mesas">Mesas</a>
+        <a href="#decorativos">Decorativos</a>
+        <a href="#contacto" class="btn-contacto">Contacto</a>
+      </nav>
+      <div class="hamburger" id="hamburger">
+        <i class="fas fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Confianza - calidad - diseño</h1>
+      <p>Muebles de importación con diseño único y calidad excepcional para tu hogar o negocio.</p>
+      <a href="#galeria" class="btn-primary">Descubre nuestra colección</a>
+    </div>
+  </section>
+
+  <!-- ========== GALERÍA ========== -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <h2 class="section-title">Nuestros modelos destacados</h2>
+      <div class="galeria-grid">
+        <div class="galeria-item">
+          <img src="assets/img/sillon-cama-astore-ambientado.webp" alt="Sillón moderno" />
+          <h3>Sillón Moderno</h3>
+          <p>Diseño escandinavo, tela de lino.</p>
+        </div>
+        <div class="galeria-item">
+          <img src="assets/img/brikka-ambientado.webp" alt="Mesa de comedor" />
+          <h3>Mesa de Comedor</h3>
+          <p>Madera de roble macizo, capacidad 6 personas.</p>
+        </div>
+        <div class="galeria-item">
+          <img src="assets/img/dayton-ambientado.webp" alt="Banco rústico" />
+          <h3>Banco Rústico</h3>
+          <p>Ideal para entradas o jardines.</p>
+        </div>
+        <div class="galeria-item">
+          <img src="assets/img/moren-perfil.webp" alt="Estante decorativo" />
+          <h3>Estante Decorativo</h3>
+          <p>Estructura metálica y madera reciclada.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== VENTAJAS ========== -->
+  <section class="ventajas">
+    <div class="container">
+      <h2 class="section-title">¿Por qué Casaevo?</h2>
+      <div class="ventajas-grid">
+        <div class="ventaja-item">
+          <i class="fas fa-shipping-fast"></i>
+          <h3>Importación directa</h3>
+          <p>Precios competitivos sin intermediarios.</p>
+        </div>
+        <div class="ventaja-item">
+          <i class="fas fa-crown"></i>
+          <h3>Calidad premium</h3>
+          <p>Materiales seleccionados y acabados impecables.</p>
+        </div>
+        <div class="ventaja-item">
+          <i class="fas fa-paint-brush"></i>
+          <h3>Diseño vanguardista</h3>
+          <p>Tendencias internacionales para tu hogar.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TESTIMONIOS ========== -->
+  <section class="testimonios">
+    <div class="container">
+      <h2 class="section-title">Lo que dicen nuestros clientes</h2>
+      <div class="testimonios-grid">
+        <div class="testimonio-item">
+          <p>"La mesa de comedor transformó mi hogar. Excelente calidad y atención."</p>
+          <span>- Ana G.</span>
+        </div>
+        <div class="testimonio-item">
+          <p>"Compré dos sillones y son increíblemente cómodos. Llegaron en perfecto estado."</p>
+          <span>- Carlos M.</span>
+        </div>
+        <div class="testimonio-item">
+          <p>"El banco rústico es exactamente lo que buscaba. Se ve espectacular."</p>
+          <span>- Laura F.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACTO ========== -->
+  <section class="contacto" id="contacto">
+    <div class="container">
+      <h2 class="section-title">Contáctanos</h2>
+      <div class="contacto-wrapper">
+        <form class="contacto-form" id="contactForm">
+          <div class="form-group">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" placeholder="Tu nombre" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" placeholder="tucorreo@ejemplo.com" required />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" rows="4" placeholder="Cuéntanos qué necesitas..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary">Enviar mensaje</button>
+        </form>
+        <div class="contacto-info">
+          <h3>Información de contacto</h3>
+          <p><i class="fas fa-map-pin"></i> Av. Principal 1234, Ciudad</p>
+          <p><i class="fas fa-phone"></i> +56 9 1234 5678</p>
+          <p><i class="fas fa-envelope"></i> contacto@casaevo.cl</p>
+          <div class="redes">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Casaevo. Todos los derechos reservados.</p>
+      <p>Muebles de importación con alma y diseño.</p>
+    </div>
+  </footer>
+
+  <!-- ========== JS ========== -->
+  <script src="main.js"></script>
+</body>
+</html>
